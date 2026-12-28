@@ -12,7 +12,7 @@ This guide uses GitHub Desktop and GitHub's website. No code editing is required
 
 1. In GitHub Desktop, choose File → Clone repository. Select the website repository from GitHub.com or paste its HTTPS URL in the URL tab.
 2. Choose a new local folder and clone it. If the repository already contains a website or application files, stop and review them before copying anything.
-3. Open the cloned folder in File Explorer. Copy the contents of this nova-website folder into the root of the clone. Include .nojekyll, all five HTML files, and the assets folder. Do not copy the .git folder. Avoid replacing existing files without reviewing them.
+3. Open the cloned folder in File Explorer. Copy the contents of this nova-website folder into the root of the clone. Include .nojekyll, all five HTML files, the assets folder, and the downloads folder. The installer is about 45.3 MiB, so use GitHub Desktop for the local commit and approved push. GitHub’s web uploader has a 25 MiB limit. Do not copy the .git folder. Avoid replacing existing files without reviewing them.
 4. In GitHub Desktop, review the changed files. Enter a summary such as “Prepare NOVA website” and select Commit to main, or the branch you intend to use.
 5. When you approve uploading these changes, select Push origin. If you use a separate branch, merge it into the branch selected for Pages when approved.
 

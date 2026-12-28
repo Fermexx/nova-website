@@ -14,7 +14,7 @@ Nothing has been published by this project setup.
 
 ## Release information
 
-The Download page deliberately lists no builds. Add an official link, version and supported platform only after the project owner approves a real release.
+The Download page links to the local Windows x64 preview installer in downloads/. The checksum is included. The installer is unsigned and clean-machine verification remains pending. Review the release before publishing.
 
 ## Privacy
 
